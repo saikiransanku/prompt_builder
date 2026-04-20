@@ -1,0 +1,11 @@
+Evaluate the given text based on the criteria provided.
+
+TEXT TO EVALUATE:
+{context}
+
+CRITERIA:
+{criteria}
+
+OUTPUT SCHEMA:
+Return exclusively a JSON object adhering to this schema:
+{schema}
